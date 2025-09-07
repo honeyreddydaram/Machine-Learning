@@ -10,7 +10,7 @@ Add new edits to this file.
 ## About the author
 
 - My preferred name is **Honey** and my pronouns are she/her.  
-- I am a **Masters** majoring in *Artificial Intelligent Systems*. 
+- I am a **Masters** majoring in *Artificial Intelligent Systems*. https://msais.eng.ufl.edu/
 - I have extensive programming experience in general.  
 - I have extensive python programming experience.  
 - I have some experience with using version control software.  
